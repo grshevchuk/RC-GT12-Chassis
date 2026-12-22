@@ -1,5 +1,5 @@
 # RC-GT12-Chassis
-Chassis inspired by modern and vintage GT12 RC racing class cars. Chassis is made by turning and 3D printing. This project was originally created as a part of my secondary school leaving examination (maturita). It gave me more practice at using CAD software, 3D printing and working on conventional lathe.
+Chassis inspired by modern and vintage GT12 RC racing class cars. Chassis is made by turning and 3D printing. This project was originally created as a part of my secondary school graduation examination (maturita). It gave me more practice at using CAD software, 3D printing and working on conventional lathe.
 
 <img width="425" height="319" alt="1" src="https://github.com/user-attachments/assets/b3b65b49-42cc-4540-9664-bfa838038f41" />
 
@@ -7,7 +7,7 @@ Chassis inspired by modern and vintage GT12 RC racing class cars. Chassis is mad
 - Type: Functional chassis for a radio-controlled racing vehicle
 - Software: DS CATIA V5, OrcaSlicer
 - Date: 10/2025
-- Purpose: Part of secondary school leaving examination
+- Purpose: Part of secondary school graduation examination
 ## Files
 - images/ - chassis overview
 - documentation/ - project summary in Czech
